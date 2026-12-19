@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=2500&pause=1000&color=FFA500&center=true&vCenter=true&width=720&height=65&lines=Hi%2C+I'm+Joshua+Fischer;Agentic+AI+Security+%7C+Security+Engineering;Building+secure%2C+governed+%26+verifiable+AI+systems" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1000&color=FFA500&center=true&vCenter=true&width=820&height=55&lines=Hi%2C+I'm+Joshua+Fischer;Agentic+AI+Security+%7C+Security+Engineering;Building+secure%2C+governed+%26+verifiable+AI+systems" />
 </h1>
 
 <h3 align="center">Agentic AI Security &nbsp;|&nbsp; Security Engineering &nbsp;|&nbsp; AI Governance &amp; GRC</h3>
