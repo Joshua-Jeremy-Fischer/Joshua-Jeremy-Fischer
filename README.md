@@ -37,16 +37,15 @@ My work combines **security architecture**, **AI-assisted software engineering**
 ### 🛡️ Agentic AI Security &amp; Governance
 
 - **[CUSTODIET — AI Security &amp; Governance Platform](https://github.com/Joshua-Jeremy-Fischer/Custodiet-Showcase)**  
-  A personal engineering project exploring deterministic AI security, cryptographic governance, and continuous control assurance.
-  - Deterministic policy enforcement with **OPA/Rego**
-  - Cryptographically bound human approvals
-  - Multi-tenant isolation with **PostgreSQL Row-Level Security**
-  - Tamper-evident audit records using **Ed25519** and **Merkle chains**
-  - Agent identity, capability restrictions, and containment
-  - Continuous security control assessment
-  - Evidence-grounded, advisory AI analysis
-  - Machine-readable audit evidence  
-  *The public showcase includes architecture documentation and 49 screenshots from an isolated demonstration environment, including 16 security scenarios.*
+  An independently engineered platform for deterministic AI security, cryptographic governance, and continuous control assurance.
+  - Deterministic policy enforcement with **OPA/Rego** and an operational tool execution broker (**PostgreSQL RLS**, schema-pinned **MCP**, and SSRF-safe webhooks)
+  - Cryptographically bound, single-use human approvals (**Ed25519 + RFC 8785 JCS**)
+  - Multi-tenant isolation with **PostgreSQL 16 `FORCE ROW LEVEL SECURITY` (17/17 tables)**
+  - Tamper-evident audit records using **Ed25519**, **SHA-256 Merkle chains**, standalone checkpoint anchoring (`custodiet-anchor`), and offline verification (`custodiet-verify`)
+  - Agent identity, monotonic containment (`NORMAL` → `CONTAINED`), canary tripwires, and live JWT revocation
+  - Continuous security control assessment (`AGRC-001`–`AGRC-010`) with **OSCAL 1.1.2** &amp; **OCSF 1.2.0** exports
+  - Evidence-grounded local **Ollama** AI analyst &amp; PEP-governed autonomous execution (`Tainted: true`, zero model enforcement authority)  
+  *The public showcase includes architecture diagrams, 49 live screenshots across 16 security scenarios, and a full live video walkthrough.*
 
 ### 🧭 Interactive Agentic AI Security Mentoring &amp; Incident Labs
 
