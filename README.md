@@ -48,6 +48,17 @@ My work combines **security architecture**, **AI-assisted software engineering**
   - Machine-readable audit evidence  
   *The public showcase includes architecture documentation and 49 screenshots from an isolated demonstration environment, including 16 security scenarios.*
 
+### 🧭 Interactive Agentic AI Security Mentoring &amp; Incident Labs
+
+- **[FREOND — The AI Cybersecurity Mentor](https://github.com/Joshua-Jeremy-Fischer/FREOND-the-AI-Mentor-)**  
+  An open-source, interactive AI Cybersecurity Mentor &amp; Agentic AI Security training workbench combining real-time voice coaching with hands-on synthetic incident response labs.
+  - Real-time bidirectional voice &amp; text mentoring via **Gemini Live API** (`16 kHz PCM` WebSocket bridge)
+  - Three coaching personas: **AI Security Mentor**, **Mock Interview**, and **Red-Team Drill** (bilingual EN / DE)
+  - Active-learning pedagogy with misconception guardrails (*Prompt Injection vs. Jailbreak*, *System Prompt ≠ Security Boundary*, *MITRE ATLAS*)
+  - Interactive 5-step **Incident Lab** (`INC-2026-0418` Indirect Prompt Injection &amp; `INC-2026-0512` MCP Credential Drift) with live topology, evidence pinning, simulated containment to `0%` blast radius, and dynamic Markdown post-mortem exports
+  - Hardened **Express + WebSocket** bridge with origin validation, rate limiting, payload caps, and structural prompt-context isolation  
+  *The public repository includes the full source code, architecture flow diagrams, and a full live video walkthrough.*
+
 ### 🔵 Threat Hunting &amp; Security Operations
 
 - **[Threat Hunting Portfolio](https://github.com/Joshua-Jeremy-Fischer/threat-hunt-portfolio)**  
